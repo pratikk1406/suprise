@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🎉</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="comic-container">
+        <!-- Page 1 -->
+        <div class="comic-page active" id="page1">
+            <div class="comic-panel panel-1">
+                <div class="speech-bubble bubble-1">
+                    <p>Hey there, big sis! 👋</p>
+                </div>
+            </div>
+            <div class="comic-panel panel-2">
+                <div class="speech-bubble bubble-2">
+                    <p>I have something special for you today...</p>
+                </div>
+            </div>
+            <div class="comic-panel panel-3">
+                <div class="speech-bubble bubble-3">
+                    <p>It's your BIRTHDAY! 🎂🎉</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 2 -->
+        <div class="comic-page" id="page2">
+            <div class="comic-panel panel-1">
+                <div class="speech-bubble bubble-1">
+                    <p>You've always been there for me, sis! 💕</p>
+                </div>
+            </div>
+            <div class="comic-panel panel-2">
+                <div class="speech-bubble bubble-2">
+                    <p>Your wisdom, kindness, and amazing spirit inspire me every day!</p>
+                </div>
+            </div>
+            <div class="comic-panel panel-3">
+                <div class="speech-bubble bubble-3">
+                    <p>Today, we celebrate YOU! 🌟</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 3 -->
+        <div class="comic-page" id="page3">
+            <div class="comic-panel panel-1">
+                <div class="speech-bubble bubble-1">
+                    <p>May your special day be filled with joy, laughter, and all your favorite things! 🎈</p>
+                </div>
+            </div>
+            <div class="comic-panel panel-2">
+                <div class="speech-bubble bubble-2">
+                    <p>And may this new year bring you endless happiness and amazing adventures! ✨</p>
+                </div>
+            </div>
+            <div class="comic-panel panel-3">
+                <div class="speech-bubble bubble-3">
+                    <p>Happy Birthday, dear sister! 🎊🎁🎉<br>Love you lots! 💖</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button class="nav-btn" id="prevBtn" onclick="changePage(-1)">← Previous</button>
+            <span class="page-indicator">
+                <span id="currentPage">1</span> / <span id="totalPages">3</span>
+            </span>
+            <button class="nav-btn" id="nextBtn" onclick="changePage(1)">Next →</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
